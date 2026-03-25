@@ -1,4 +1,5 @@
-# EasyCare
+# EasyCare -
+App link - https://easy-care-ng.lovable.app
 Medical VA &amp; Patient Care Coordinator (2+ yrs) building data-driven healthcare solutions. Creator of EasyCare - a telemedicine platform improving access for underserved Nigerians through multilingual voice input, offline emergency tools, flexible consultations, and real-time health insights.
 [EasyCare-Project-Brief-FINAL.txt](https://github.com/user-attachments/files/26246998/EasyCare-Project-Brief-FINAL.txt)
 ═══════════════════════════════════════════════════════════════════
